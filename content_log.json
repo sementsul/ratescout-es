@@ -1294,5 +1294,18 @@
   "action": "market-live",
   "lang": "es",
   "blogger": "https://ratescout-es.blogspot.com/2026/11/mercado-hoy-resumen-ratescout.html"
+ },
+ {
+  "at": "2026-12-01T23:53:35+00:00",
+  "action": "market-daily",
+  "lang": "en",
+  "slug": "market-2026-12-01",
+  "blogger": "https://ratescouten.blogspot.com/2026/12/market-in-24h-2026-12-01.html"
+ },
+ {
+  "at": "2026-12-01T23:53:36+00:00",
+  "action": "market-live",
+  "lang": "en",
+  "blogger": "https://ratescouten.blogspot.com/2026/12/market-today-ratescout-brief.html"
  }
 ]
