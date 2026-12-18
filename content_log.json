@@ -1307,5 +1307,18 @@
   "action": "market-live",
   "lang": "en",
   "blogger": "https://ratescouten.blogspot.com/2026/12/market-today-ratescout-brief.html"
+ },
+ {
+  "at": "2026-12-18T11:34:25+00:00",
+  "action": "market-daily",
+  "lang": "fr",
+  "slug": "marche-2026-12-18",
+  "blogger": "https://ratescout-fr.blogspot.com/2026/12/marche-en-24h-2026-12-18.html"
+ },
+ {
+  "at": "2026-12-18T11:34:25+00:00",
+  "action": "market-live",
+  "lang": "fr",
+  "blogger": "https://ratescout-fr.blogspot.com/2026/12/marche-du-jour-resume-ratescout.html"
  }
 ]
